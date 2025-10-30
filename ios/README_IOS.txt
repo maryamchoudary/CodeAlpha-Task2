@@ -1,0 +1,1 @@
+iOS platform files are not included. Run `flutter create .` in this folder to generate them.
